@@ -5,13 +5,15 @@ work-rules/
 ├── AGENTS.md
 └── rules/
     ├── writing.md
-    └── edit-scope.md
+    ├── edit-scope.md
+    └── naming.md
 ```
 
 ## 규칙
 
 - 답변 전에 [글쓰기 규칙](rules/writing.md)을 읽고 따릅니다.
 - 파일을 고치기 전에 [수정 범위 규칙](rules/edit-scope.md)을 읽고 따릅니다.
+- 새 규칙 파일을 만들기 전에 [파일명 규칙](rules/naming.md)을 읽고 따릅니다.
 
 ## 규칙 추가 절차
 
