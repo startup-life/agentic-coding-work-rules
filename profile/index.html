@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="신입 프론트엔드 개발자 자기소개 페이지입니다. React 기반 독서 기록장과 JavaScript 기반 동네 날씨 프로젝트를 소개합니다."
+  />
+  <title>신입 프론트엔드 개발자 | 자기소개 &amp; 포트폴리오</title>
+
+  <!-- Fonts: Pretendard + Plus Jakarta Sans + JetBrains Mono -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
+  />
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">본문으로 바로가기</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="포트폴리오 상단으로 이동">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <!-- 본인 이름으로 교체하세요 -->
+        <span class="brand-name">FE Portfolio</span>
+        <span class="brand-tag">신입 프론트엔드</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="주요 메뉴">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#about">소개</a></li>
+          <li><a class="nav-link" href="#projects">프로젝트</a></li>
+          <li><a class="nav-link" href="#skills">기술 스택</a></li>
+          <li><a class="nav-link" href="#contact">연락처</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="btn btn-secondary btn-sm header-print-btn"
+          id="print-resume-btn"
+          title="브라우저 인쇄 기능으로 PDF 저장"
+        >
+          PDF 저장
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="다크 모드로 전환"
+          title="테마 전환"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="menu-toggle"
+          aria-label="메뉴 열기"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="status-pill">
+            <span class="status-pulse" aria-hidden="true"></span>
+            <span>지원 직무 · 신입 프론트엔드 개발자</span>
+          </div>
+
+          <h1 class="hero-title">
+            사용자가 바로 쓸 수 있는<br />
+            화면을 만드는 <span class="accent-text">신입 프론트엔드</span><br />
+            개발자입니다.
+          </h1>
+
+          <p class="hero-lead">
+            <strong>React</strong>로 데이터를 등록하고 검색하는 화면을 구현하고,
+            <strong>JavaScript</strong>로 외부 날씨 정보를 불러와 지역별 기온을 표시하는 프로젝트를 직접 만들었습니다.
+            기초를 탄탄히 다지며 읽기 쉬운 코드와 사용하기 편한 UI를 지향합니다.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#projects">프로젝트 살펴보기</a>
+            <a class="btn btn-secondary" href="#skills">기술 스택 보기</a>
+            <a class="btn btn-ghost" href="#contact">연락처 →</a>
+          </div>
+
+          <ul class="hero-meta" aria-label="지원자 핵심 정보">
+            <li>
+              <span class="meta-label">지원 직무</span>
+              <span class="meta-value">신입 프론트엔드 개발자</span>
+            </li>
+            <li>
+              <span class="meta-label">주요 기술</span>
+              <span class="meta-value">React · JavaScript · HTML/CSS</span>
+            </li>
+            <li>
+              <span class="meta-label">대표 프로젝트</span>
+              <span class="meta-value">독서 기록장 · 동네 날씨</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Applicant Summary Card -->
+        <aside class="profile-card reveal" aria-label="지원자 요약 카드">
+          <div class="avatar-wrap">
+            <!-- 본인 프로필 사진이 있다면 assets/avatar.svg 경로를 교체하세요 -->
+            <img
+              src="assets/avatar.svg"
+              alt="신입 프론트엔드 개발자 프로필 이미지"
+              width="400"
+              height="400"
+            />
+          </div>
+          <div class="profile-card-body">
+            <div class="profile-identity">
+              <!-- 본인 이름으로 수정해 주세요 -->
+              <h2>신입 프론트엔드 개발자</h2>
+              <p>Frontend Developer Applicant</p>
+            </div>
+
+            <div class="profile-highlights">
+              <div class="highlight-item">
+                <span class="highlight-key">지원 직무</span>
+                <span class="highlight-val">신입 프론트엔드 개발자</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-key">핵심 구현</span>
+                <span class="highlight-val">등록·검색 UI · 외부 데이터 연동</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-key">이메일</span>
+                <span class="highlight-val mono-val">your-email@example.com</span>
+              </div>
+            </div>
+
+            <div class="profile-quick-links">
+              <a href="#projects">Projects</a>
+              <a href="#skills">Skills</a>
+              <a href="#contact">Contact</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About & Focus Section -->
+    <section class="section section-alt" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 / ABOUT</span>
+          <h2 class="section-title">직접 만들며 익힌 프론트엔드 기본기</h2>
+          <p class="section-desc">
+            일상에서 필요한 기능을 웹 화면으로 직접 구현하며 상태 관리와 데이터 연동의 흐름을 익혀왔습니다.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-story reveal">
+            <p>
+              신입 프론트엔드 개발자로서 <strong>사용자의 입력과 외부 데이터가 화면에 자연스럽게 반영되는 과정</strong>에 집중해 프로젝트를 진행했습니다.
+            </p>
+            <p>
+              <strong>독서 기록장</strong>에서는 React를 사용해 읽은 책을 등록하고 제목으로 원하는 책을 빠르게 찾을 수 있는 화면을 구성했고,
+              <strong>동네 날씨</strong>에서는 JavaScript로 날씨 정보를 불러와 지역별 기온을 한눈에 확인할 수 있도록 구현했습니다.
+            </p>
+            <p>
+              작은 기능이라도 사용자가 헷갈리지 않도록 명확한 화면 구조를 설계하고, 꾸준히 코드 품질과 웹 표준을 개선해 나가고 있습니다.
+            </p>
+          </div>
+
+          <div class="principles-list reveal">
+            <article class="principle-card">
+              <span class="principle-num">FOCUS 01</span>
+              <h3>상태 기반 UI 구현 (React)</h3>
+              <p>사용자 입력으로 데이터를 등록하고, 검색어 변화에 따라 목록이 즉시 갱신되는 인터랙티브 화면을 설계합니다.</p>
+            </article>
+            <article class="principle-card">
+              <span class="principle-num">FOCUS 02</span>
+              <h3>외부 데이터 조회 및 표시 (JavaScript)</h3>
+              <p>JavaScript로 날씨 정보를 비동기적으로 불러오고, 필요한 지역별 기온 데이터를 정리해 화면에 표시합니다.</p>
+            </article>
+            <article class="principle-card">
+              <span class="principle-num">FOCUS 03</span>
+              <h3>명확하고 읽기 쉬운 화면 구성</h3>
+              <p>채용 담당자와 사용자 모두 핵심 정보를 빠르게 파악할 수 있도록 간결한 레이아웃과 반응형 UI를 지향합니다.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section (From Attached Resume) -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div class="section-header">
+            <span class="section-eyebrow">02 / PROJECTS</span>
+            <h2 class="section-title">프로젝트 경험</h2>
+            <p class="section-desc">
+              이력서에 기재된 두 가지 프로젝트의 구현 내용과 사용 기술입니다. 버튼을 눌러 상세 내용을 확인하실 수 있습니다.
+            </p>
+          </div>
+
+          <div class="filter-group" role="group" aria-label="프로젝트 기술 필터">
+            <button type="button" class="filter-btn is-active" data-filter="all">전체 (2)</button>
+            <button type="button" class="filter-btn" data-filter="react">React</button>
+            <button type="button" class="filter-btn" data-filter="javascript">JavaScript</button>
+          </div>
+        </div>
+
+        <div class="projects-grid projects-grid-two" id="projects-grid">
+          <!-- Project 1: 독서 기록장 -->
+          <article class="project-card reveal" data-category="react">
+            <div class="project-thumb thumb-cobalt" aria-hidden="true">
+              <span class="thumb-pill">React 프로젝트</span>
+              <span class="thumb-code">독서 기록장</span>
+              <span class="thumb-sub">Book Registration &amp; Title Search UI</span>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-cat">React 화면 구현</span>
+                <span class="project-year">등록 · 검색 기능</span>
+              </div>
+              <h3>독서 기록장</h3>
+              <p>React로 읽은 책을 등록하고 제목으로 검색하는 화면을 만들었습니다.</p>
+
+              <div class="project-impact">
+                <strong>주요 구현 내용</strong>
+                <span>읽은 책 등록 폼과 목록 렌더링, 제목 키워드 기반 실시간 검색 화면 구성</span>
+              </div>
+
+              <ul class="tag-list compact">
+                <li>React</li>
+                <li>JavaScript</li>
+                <li>HTML5</li>
+                <li>CSS3</li>
+              </ul>
+
+              <div class="project-actions">
+                <button type="button" class="btn btn-primary btn-sm" data-open-project="reading-log">
+                  프로젝트 상세 보기
+                </button>
+                <div class="project-ext-links">
+                  <!-- 실제 GitHub / 배포 링크로 교체하세요 -->
+                  <a href="#projects" data-link-notice="독서 기록장 GitHub">GitHub</a>
+                  <a href="#projects" data-link-notice="독서 기록장 배포">Live Demo</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: 동네 날씨 -->
+          <article class="project-card reveal" data-category="javascript">
+            <div class="project-thumb thumb-emerald" aria-hidden="true">
+              <span class="thumb-pill">JavaScript 프로젝트</span>
+              <span class="thumb-code">동네 날씨</span>
+              <span class="thumb-sub">Weather Data Fetch &amp; Regional Temperature</span>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-cat">JavaScript 데이터 연동</span>
+                <span class="project-year">API 조회 · 기온 표시</span>
+              </div>
+              <h3>동네 날씨</h3>
+              <p>JavaScript로 날씨 정보를 불러와 지역별 기온을 표시했습니다.</p>
+
+              <div class="project-impact">
+                <strong>주요 구현 내용</strong>
+                <span>JavaScript 기반 날씨 데이터 호출, 지역별 기온 정보 가공 및 동적 UI 표시</span>
+              </div>
+
+              <ul class="tag-list compact">
+                <li>JavaScript</li>
+                <li>Weather Data / API</li>
+                <li>HTML5</li>
+                <li>CSS3</li>
+              </ul>
+
+              <div class="project-actions">
+                <button type="button" class="btn btn-primary btn-sm" data-open-project="local-weather">
+                  프로젝트 상세 보기
+                </button>
+                <div class="project-ext-links">
+                  <!-- 실제 GitHub / 배포 링크로 교체하세요 -->
+                  <a href="#projects" data-link-notice="동네 날씨 GitHub">GitHub</a>
+                  <a href="#projects" data-link-notice="동네 날씨 배포">Live Demo</a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section (Aligned with Resume) -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">03 / SKILLS</span>
+          <h2 class="section-title">활용 기술 스택</h2>
+          <p class="section-desc">
+            프로젝트에서 직접 사용해 본 핵심 기술을 중심으로 정리했습니다.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <h3>React</h3>
+              <span class="skill-badge">독서 기록장</span>
+            </div>
+            <ul class="skill-points">
+              <li>컴포넌트 단위로 화면을 구성하고 상태(State)로 데이터를 관리합니다.</li>
+              <li>입력 폼으로 읽은 책을 등록하고 목록에 반영하는 화면을 구현했습니다.</li>
+              <li>제목 검색어에 맞춰 책 목록을 필터링해 보여주는 UI를 개발했습니다.</li>
+            </ul>
+            <ul class="tag-list">
+              <li>React</li>
+              <li>Component UI</li>
+              <li>State Management</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <h3>JavaScript</h3>
+              <span class="skill-badge">동네 날씨</span>
+            </div>
+            <ul class="skill-points">
+              <li>외부 날씨 정보를 비동기적으로 불러와 응답 데이터를 처리합니다.</li>
+              <li>지역별 기온 정보를 추출해 화면 요소에 동적으로 표시했습니다.</li>
+              <li>사용자 동작에 따른 이벤트 처리와 DOM 업데이트를 구현합니다.</li>
+            </ul>
+            <ul class="tag-list">
+              <li>JavaScript (ES6+)</li>
+              <li>Async / Fetch</li>
+              <li>DOM Manipulation</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <h3>HTML &amp; CSS</h3>
+              <span class="skill-badge">웹 기본기</span>
+            </div>
+            <ul class="skill-points">
+              <li>의미에 맞는 시맨틱 태그로 문서 구조를 깔끔하게 작성합니다.</li>
+              <li>Flexbox·Grid를 활용해 데스크톱과 모바일 환경에 대응합니다.</li>
+              <li>가독성과 정보 위계를 고려한 깔끔한 인터페이스를 구성합니다.</li>
+            </ul>
+            <ul class="tag-list">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>Responsive Web</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">04 / CONTACT</span>
+          <h2 class="section-title">연락처</h2>
+          <p class="section-desc">
+            신입 프론트엔드 개발자 포지션 관련 연락이나 면접 제안을 기다리고 있습니다.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="email-card">
+              <span class="meta-label">이메일 (본인 주소로 변경해 주세요)</span>
+              <div class="email-row">
+                <a class="email-address" href="mailto:your-email@example.com">your-email@example.com</a>
+                <button type="button" class="btn btn-secondary btn-sm" data-copy-email="your-email@example.com">
+                  주소 복사
+                </button>
+              </div>
+            </div>
+
+            <div class="social-links">
+              <!-- 본인 GitHub, 블로그 주소로 교체하세요 -->
+              <a class="social-card" href="#contact" data-link-notice="GitHub 프로필">
+                <span class="social-name">GitHub</span>
+                <span class="social-handle">링크를 연결해 주세요 ↗</span>
+              </a>
+              <a class="social-card" href="#contact" data-link-notice="기술 블로그">
+                <span class="social-name">Tech Blog</span>
+                <span class="social-handle">링크를 연결해 주세요 ↗</span>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <div class="form-row">
+              <label for="sender-name">담당자명 / 소속</label>
+              <input id="sender-name" name="name" type="text" placeholder="예: 홍길동 (채용 담당자)" required />
+            </div>
+            <div class="form-row">
+              <label for="sender-email">회신 받을 이메일</label>
+              <input id="sender-email" name="email" type="email" placeholder="recruiter@company.com" required />
+            </div>
+            <div class="form-row">
+              <label for="sender-message">메시지</label>
+              <textarea id="sender-message" name="message" rows="4" placeholder="면접 일정이나 문의 내용을 남겨주세요." required></textarea>
+            </div>
+            <div class="form-footer">
+              <span class="form-hint">* 정적 페이지 예시 폼입니다. 실제 수신을 위해 이메일 또는 Formspree 연결을 권장합니다.</span>
+              <button type="submit" class="btn btn-primary">메시지 보내기</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="current-year">2026</span> 신입 프론트엔드 개발자 포트폴리오</p>
+      <a class="back-to-top" href="#top">맨 위로 ↑</a>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="modal-category" id="modal-category"></span>
+          <h3 class="modal-title" id="modal-title"></h3>
+        </div>
+        <button type="button" class="icon-btn" id="modal-close" aria-label="모달 닫기">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-meta-strip" id="modal-meta"></div>
+        <p class="modal-summary" id="modal-summary"></p>
+
+        <div class="modal-section">
+          <h4>구현한 핵심 기능</h4>
+          <ul class="timeline-bullets" id="modal-features"></ul>
+        </div>
+
+        <div class="modal-section modal-trouble-box">
+          <h4>구현 포인트</h4>
+          <p class="trouble-item"><strong>화면 구성:</strong> <span id="modal-point-ui"></span></p>
+          <p class="trouble-item"><strong>데이터 흐름:</strong> <span id="modal-point-data"></span></p>
+        </div>
+
+        <div class="modal-section">
+          <h4>사용 기술</h4>
+          <ul class="tag-list" id="modal-tags"></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

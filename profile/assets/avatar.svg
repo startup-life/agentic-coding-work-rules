@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="신입 프론트엔드 개발자 프로필 일러스트">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E8EEFC" />
+      <stop offset="55%" stop-color="#DCE6FA" />
+      <stop offset="100%" stop-color="#EFE7DC" />
+    </linearGradient>
+    <linearGradient id="shirt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#254EDB" />
+      <stop offset="100%" stop-color="#19338F" />
+    </linearGradient>
+    <linearGradient id="skin" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F7D7C4" />
+      <stop offset="100%" stop-color="#EBC0A8" />
+    </linearGradient>
+    <clipPath id="frame">
+      <rect width="400" height="400" rx="32" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="400" height="400" fill="url(#bg)" />
+    <!-- Subtle editorial geometric shapes -->
+    <circle cx="330" cy="76" r="56" fill="#2F5BEA" opacity="0.1" />
+    <circle cx="62" cy="316" r="78" fill="#C97B4B" opacity="0.1" />
+    <path d="M0 296 Q120 250 240 296 T400 280 L400 400 L0 400 Z" fill="#FFFFFF" opacity="0.35" />
+
+    <!-- Shoulders & Sweater -->
+    <path d="M84 408 C92 318 134 282 200 282 C266 282 308 318 316 408 Z" fill="url(#shirt)" />
+    <path d="M168 286 Q200 316 232 286" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.7" />
+
+    <!-- Neck -->
+    <rect x="178" y="236" width="44" height="58" rx="20" fill="#E6B69C" />
+
+    <!-- Back Hair -->
+    <path d="M124 174 C122 106 154 78 200 78 C246 78 278 106 276 174 C276 208 266 236 254 248 L146 248 C134 236 124 208 124 174 Z" fill="#1E2433" />
+
+    <!-- Ears -->
+    <circle cx="136" cy="186" r="14" fill="url(#skin)" />
+    <circle cx="264" cy="186" r="14" fill="url(#skin)" />
+
+    <!-- Face -->
+    <path d="M138 168 C138 124 164 102 200 102 C236 102 262 124 262 168 C262 218 234 252 200 252 C166 252 138 218 138 168 Z" fill="url(#skin)" />
+
+    <!-- Front Hair -->
+    <path d="M134 162 C136 112 166 86 202 86 C238 86 266 112 266 160 C252 136 232 124 208 122 C186 120 162 130 144 156 Z" fill="#1E2433" />
+    <path d="M166 104 C188 122 216 126 244 120" fill="none" stroke="#313B52" stroke-width="4" stroke-linecap="round" opacity="0.55" />
+
+    <!-- Glasses -->
+    <g stroke="#1E2433" stroke-width="4" fill="#FFFFFF" fill-opacity="0.18">
+      <rect x="152" y="164" width="38" height="28" rx="10" />
+      <rect x="210" y="164" width="38" height="28" rx="10" />
+      <line x1="190" y1="176" x2="210" y2="176" />
+    </g>
+
+    <!-- Eyes -->
+    <circle cx="171" cy="178" r="4.2" fill="#1E2433" />
+    <circle cx="229" cy="178" r="4.2" fill="#1E2433" />
+    <circle cx="172.5" cy="176.5" r="1.4" fill="#FFFFFF" />
+    <circle cx="230.5" cy="176.5" r="1.4" fill="#FFFFFF" />
+
+    <!-- Eyebrows -->
+    <path d="M158 154 Q171 149 184 153" fill="none" stroke="#1E2433" stroke-width="3.5" stroke-linecap="round" />
+    <path d="M216 153 Q229 149 242 154" fill="none" stroke="#1E2433" stroke-width="3.5" stroke-linecap="round" />
+
+    <!-- Subtle Cheeks & Smile -->
+    <ellipse cx="156" cy="202" rx="10" ry="5" fill="#E38A76" opacity="0.28" />
+    <ellipse cx="244" cy="202" rx="10" ry="5" fill="#E38A76" opacity="0.28" />
+    <path d="M184 214 Q200 226 216 214" fill="none" stroke="#8C4B3B" stroke-width="4" stroke-linecap="round" />
+  </g>
+</svg>
